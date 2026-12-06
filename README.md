@@ -4,24 +4,24 @@ Game client developer working with **Unreal Engine** and **Unity**.
 
 [![Email](https://img.shields.io/badge/Email-jjm13.dev@gmail.com-313131?style=flat&labelColor=545454)](mailto:jjm13.dev@gmail.com)
 
-#### 🎮 Projects
+#### Projects
 
 - **[Trombone Rumble](https://store.steampowered.com/app/4418320/Trombone_Rumble/)** — Rhythm + brawling party game, out now on Steam `Unreal Engine`
 - **[EasySession](https://github.com/JeongJongMun/EasySession)** — Unreal Engine plugin for sessions, parties & matchmaking in a few Blueprint nodes `C++`
 - **[EasyClipStash](https://github.com/JeongJongMun/EasyClipStash)** — Windows tray app that saves clipboard images & text with one hotkey `C#`
 
-#### 💼 Experience
+#### Experience
 
 - **Consalad** — Unity Client Intern <sub>2024.09 – 2024.12</sub>
 - **Krafton Jungle 4th** — Software Development <sub>2024.01 – 2024.05</sub>
 - **Korea Aerospace University** — Software Engineering <sub>2019 –</sub>
 
-#### 🛠 Tech
+#### Tech
 
-`C++` `C#` `C` `Python` · `Unreal Engine` `Unity` · `Git` `SVN`
+`C++` `C#` `C` `Python` / `Unreal Engine` `Unity` / `Git` `SVN`
 
 <details>
-<summary>📊 Stats</summary>
+<summary>Stats</summary>
 <br>
 
 <img src="https://github-stats-extended.vercel.app/api?username=JeongJongMun" height="150" />

@@ -2,7 +2,6 @@
 
 Game client developer working with **Unreal Engine** and **Unity**.
 
-[![Blog](https://img.shields.io/badge/Blog-jeongjongmun.github.io-313131?style=flat&labelColor=545454)](https://jeongjongmun.github.io/)
 [![Email](https://img.shields.io/badge/Email-jjm13.dev@gmail.com-313131?style=flat&labelColor=545454)](mailto:jjm13.dev@gmail.com)
 
 #### 🎮 Projects

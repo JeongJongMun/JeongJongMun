@@ -20,6 +20,10 @@ Game client developer working with **Unreal Engine** and **Unity**.
 
 `C++` `C#` `C` `Python` / `Unreal Engine` `Unity` / `Git` `SVN`
 
+#### Open Source
+
+- **[Dopamine](https://github.com/digimezzo/dopamine)** — Added pinning artists to the top of the artist list [#1342](https://github.com/digimezzo/dopamine/pull/1342) `TypeScript`
+
 <details>
 <summary>Stats</summary>
 <br>
